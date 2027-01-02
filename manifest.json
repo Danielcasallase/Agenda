@@ -1,1 +1,15 @@
-{"name": "Mi agenda 2027", "short_name": "Agenda", "start_url": "./", "display": "standalone", "background_color": "#ffffff", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
+{
+  "name": "Mi agenda 2027",
+  "short_name": "Agenda",
+  "description": "Calendario, tareas, hábitos y metas de 2027.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c9544d",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
